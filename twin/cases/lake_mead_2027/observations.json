@@ -59,6 +59,64 @@
     }
    },
    "meaning": "Diferencias exactas contra cada política y escenario congelados. Los escenarios más cercanos son descriptivos, sin umbral ni probabilidad."
+  },
+  {
+   "case": "lake_mead_2027",
+   "prediction_sha256": "9e87b700b98b604bdc2d536c56ccf27c40caabb296253137b5146cd6c2ab5329",
+   "frozen_at": "2026-10-17T05:29:03+00:00",
+   "step": 2,
+   "step_date": "2026-11-30",
+   "reading_date": "2026-11-30",
+   "variable": "mead",
+   "unit": "kaf",
+   "value_exact": "7071/1",
+   "observed_at": "2026-12-15T12:00:00-08:00",
+   "source": "Bureau of Reclamation, \"December 2026 Most Probable 24-Month Study – 6 maf Lake Powell Release Scenario\", 15/12/2026, https://www.usbr.gov/lc/region/g4000/24mo_6.pdf, Hoover Dam - Lake Mead row: \"Nov 2026 394 262 39 417 7.0 17 413 460 1041.35 7071\" (same row in 24mo_7.pdf)",
+   "origin": "CITED_PUBLIC_READING",
+   "source_authentication": "NOT_ESTABLISHED",
+   "temporal_relation": "PROSPECTIVE_REFERENCE",
+   "model_was_calibrated": false,
+   "comparisons": {
+    "release_6": {
+     "scenarios": {
+      "minimum": {
+       "predicted_exact": "6534/1",
+       "delta_exact": "537/1"
+      },
+      "most_probable": {
+       "predicted_exact": "6568/1",
+       "delta_exact": "503/1"
+      },
+      "maximum": {
+       "predicted_exact": "6609/1",
+       "delta_exact": "462/1"
+      }
+     },
+     "nearest_scenarios": [
+      "maximum"
+     ]
+    },
+    "release_7": {
+     "scenarios": {
+      "minimum": {
+       "predicted_exact": "6534/1",
+       "delta_exact": "537/1"
+      },
+      "most_probable": {
+       "predicted_exact": "6568/1",
+       "delta_exact": "503/1"
+      },
+      "maximum": {
+       "predicted_exact": "6609/1",
+       "delta_exact": "462/1"
+      }
+     },
+     "nearest_scenarios": [
+      "maximum"
+     ]
+    }
+   },
+   "meaning": "Diferencias exactas contra cada política y escenario congelados. Los escenarios más cercanos son descriptivos, sin umbral ni probabilidad."
   }
  ]
 }
