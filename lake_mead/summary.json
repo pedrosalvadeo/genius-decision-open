@@ -15,9 +15,9 @@
    "lake": "mead",
    "scenario": "maximum",
    "lead": 1,
-   "count": 72,
-   "mean_error": "-889/24",
-   "mean_absolute_error": "3121/24",
+   "count": 73,
+   "mean_error": "-2205/73",
+   "mean_absolute_error": "9825/73",
    "max_absolute_error": "795"
   },
   {
@@ -33,9 +33,9 @@
    "lake": "mead",
    "scenario": "maximum",
    "lead": 3,
-   "count": 71,
-   "mean_error": "-7048/71",
-   "mean_absolute_error": "18438/71",
+   "count": 72,
+   "mean_error": "-93",
+   "mean_absolute_error": "9395/36",
    "max_absolute_error": "1459"
   },
   {
@@ -60,18 +60,18 @@
    "lake": "mead",
    "scenario": "maximum",
    "lead": 6,
-   "count": 70,
-   "mean_error": "-12094/35",
-   "mean_absolute_error": "17833/35",
+   "count": 71,
+   "mean_error": "-23989/71",
+   "mean_absolute_error": "35865/71",
    "max_absolute_error": "3246"
   },
   {
    "lake": "mead",
    "scenario": "maximum",
    "lead": 7,
-   "count": 69,
-   "mean_error": "-9861/23",
-   "mean_absolute_error": "13425/23",
+   "count": 70,
+   "mean_error": "-30817/70",
+   "mean_absolute_error": "41509/70",
    "max_absolute_error": "3334"
   },
   {
@@ -96,9 +96,9 @@
    "lake": "mead",
    "scenario": "maximum",
    "lead": 10,
-   "count": 68,
-   "mean_error": "-13207/17",
-   "mean_absolute_error": "15996/17",
+   "count": 69,
+   "mean_error": "-54320/69",
+   "mean_absolute_error": "65476/69",
    "max_absolute_error": "3929"
   },
   {
@@ -123,9 +123,9 @@
    "lake": "mead",
    "scenario": "maximum",
    "lead": 13,
-   "count": 67,
-   "mean_error": "-73932/67",
-   "mean_absolute_error": "92814/67",
+   "count": 68,
+   "mean_error": "-18827/17",
+   "mean_absolute_error": "47095/34",
    "max_absolute_error": "4573"
   },
   {
@@ -141,9 +141,9 @@
    "lake": "mead",
    "scenario": "maximum",
    "lead": 15,
-   "count": 66,
-   "mean_error": "-29021/22",
-   "mean_absolute_error": "36297/22",
+   "count": 67,
+   "mean_error": "-88303/67",
+   "mean_absolute_error": "110131/67",
    "max_absolute_error": "5006"
   },
   {
@@ -177,9 +177,9 @@
    "lake": "mead",
    "scenario": "maximum",
    "lead": 19,
-   "count": 65,
-   "mean_error": "-126378/65",
-   "mean_absolute_error": "151618/65",
+   "count": 66,
+   "mean_error": "-64415/33",
+   "mean_absolute_error": "77035/33",
    "max_absolute_error": "6242"
   },
   {
@@ -204,9 +204,9 @@
    "lake": "mead",
    "scenario": "maximum",
    "lead": 22,
-   "count": 64,
-   "mean_error": "-39521/16",
-   "mean_absolute_error": "45373/16",
+   "count": 65,
+   "mean_error": "-160947/65",
+   "mean_absolute_error": "36871/13",
    "max_absolute_error": "7915"
   },
   {
@@ -222,243 +222,243 @@
    "lake": "mead",
    "scenario": "minimum",
    "lead": 0,
-   "count": 106,
-   "mean_error": "619/53",
-   "mean_absolute_error": "2411/53",
+   "count": 107,
+   "mean_error": "1368/107",
+   "mean_absolute_error": "4952/107",
    "max_absolute_error": "263"
   },
   {
    "lake": "mead",
    "scenario": "minimum",
    "lead": 1,
-   "count": 105,
-   "mean_error": "6779/105",
-   "mean_absolute_error": "4051/35",
+   "count": 106,
+   "mean_error": "3658/53",
+   "mean_absolute_error": "6345/53",
    "max_absolute_error": "1056"
   },
   {
    "lake": "mead",
    "scenario": "minimum",
    "lead": 2,
-   "count": 104,
-   "mean_error": "12187/104",
-   "mean_absolute_error": "20031/104",
+   "count": 105,
+   "mean_error": "4224/35",
+   "mean_absolute_error": "20516/105",
    "max_absolute_error": "1800"
   },
   {
    "lake": "mead",
    "scenario": "minimum",
    "lead": 3,
-   "count": 103,
-   "mean_error": "17921/103",
-   "mean_absolute_error": "28379/103",
+   "count": 104,
+   "mean_error": "18377/104",
+   "mean_absolute_error": "28835/104",
    "max_absolute_error": "2237"
   },
   {
    "lake": "mead",
    "scenario": "minimum",
    "lead": 4,
-   "count": 102,
-   "mean_error": "3629/17",
-   "mean_absolute_error": "17842/51",
+   "count": 103,
+   "mean_error": "22188/103",
+   "mean_absolute_error": "36098/103",
    "max_absolute_error": "2660"
   },
   {
    "lake": "mead",
    "scenario": "minimum",
    "lead": 5,
-   "count": 101,
-   "mean_error": "26652/101",
-   "mean_absolute_error": "43624/101",
+   "count": 102,
+   "mean_error": "13577/51",
+   "mean_absolute_error": "22063/51",
    "max_absolute_error": "2903"
   },
   {
    "lake": "mead",
    "scenario": "minimum",
    "lead": 6,
-   "count": 100,
-   "mean_error": "30197/100",
-   "mean_absolute_error": "50307/100",
+   "count": 101,
+   "mean_error": "30683/101",
+   "mean_absolute_error": "50793/101",
    "max_absolute_error": "3008"
   },
   {
    "lake": "mead",
    "scenario": "minimum",
    "lead": 7,
-   "count": 99,
-   "mean_error": "37016/99",
-   "mean_absolute_error": "18728/33",
+   "count": 100,
+   "mean_error": "18101/50",
+   "mean_absolute_error": "28499/50",
    "max_absolute_error": "3256"
   },
   {
    "lake": "mead",
    "scenario": "minimum",
    "lead": 8,
-   "count": 98,
-   "mean_error": "44323/98",
-   "mean_absolute_error": "62617/98",
+   "count": 99,
+   "mean_error": "43471/99",
+   "mean_absolute_error": "63469/99",
    "max_absolute_error": "3402"
   },
   {
    "lake": "mead",
    "scenario": "minimum",
    "lead": 9,
-   "count": 97,
-   "mean_error": "50076/97",
-   "mean_absolute_error": "68042/97",
+   "count": 98,
+   "mean_error": "49237/98",
+   "mean_absolute_error": "68881/98",
    "max_absolute_error": "3420"
   },
   {
    "lake": "mead",
    "scenario": "minimum",
    "lead": 10,
-   "count": 96,
-   "mean_error": "27905/48",
-   "mean_absolute_error": "36607/48",
+   "count": 97,
+   "mean_error": "54974/97",
+   "mean_absolute_error": "74050/97",
    "max_absolute_error": "3433"
   },
   {
    "lake": "mead",
    "scenario": "minimum",
    "lead": 11,
-   "count": 95,
-   "mean_error": "63943/95",
-   "mean_absolute_error": "80209/95",
+   "count": 96,
+   "mean_error": "21063/32",
+   "mean_absolute_error": "80963/96",
    "max_absolute_error": "3658"
   },
   {
    "lake": "mead",
    "scenario": "minimum",
    "lead": 12,
-   "count": 94,
-   "mean_error": "70363/94",
-   "mean_absolute_error": "86089/94",
+   "count": 95,
+   "mean_error": "69828/95",
+   "mean_absolute_error": "86624/95",
    "max_absolute_error": "3801"
   },
   {
    "lake": "mead",
    "scenario": "minimum",
    "lead": 13,
-   "count": 93,
-   "mean_error": "77344/93",
-   "mean_absolute_error": "30740/31",
+   "count": 94,
+   "mean_error": "76955/94",
+   "mean_absolute_error": "92609/94",
    "max_absolute_error": "3988"
   },
   {
    "lake": "mead",
    "scenario": "minimum",
    "lead": 14,
-   "count": 92,
-   "mean_error": "84635/92",
-   "mean_absolute_error": "99145/92",
+   "count": 93,
+   "mean_error": "84526/93",
+   "mean_absolute_error": "99254/93",
    "max_absolute_error": "4043"
   },
   {
    "lake": "mead",
    "scenario": "minimum",
    "lead": 15,
-   "count": 91,
-   "mean_error": "92262/91",
-   "mean_absolute_error": "106688/91",
+   "count": 92,
+   "mean_error": "46087/46",
+   "mean_absolute_error": "26694/23",
    "max_absolute_error": "4172"
   },
   {
    "lake": "mead",
    "scenario": "minimum",
    "lead": 16,
-   "count": 90,
-   "mean_error": "32989/30",
-   "mean_absolute_error": "112787/90",
+   "count": 91,
+   "mean_error": "98874/91",
+   "mean_absolute_error": "112880/91",
    "max_absolute_error": "4234"
   },
   {
    "lake": "mead",
    "scenario": "minimum",
    "lead": 17,
-   "count": 89,
-   "mean_error": "107071/89",
-   "mean_absolute_error": "120065/89",
+   "count": 90,
+   "mean_error": "107051/90",
+   "mean_absolute_error": "24017/18",
    "max_absolute_error": "4231"
   },
   {
    "lake": "mead",
    "scenario": "minimum",
    "lead": 18,
-   "count": 88,
-   "mean_error": "113611/88",
-   "mean_absolute_error": "126109/88",
+   "count": 89,
+   "mean_error": "113426/89",
+   "mean_absolute_error": "126294/89",
    "max_absolute_error": "4376"
   },
   {
    "lake": "mead",
    "scenario": "minimum",
    "lead": 19,
-   "count": 87,
-   "mean_error": "120716/87",
-   "mean_absolute_error": "133898/87",
+   "count": 88,
+   "mean_error": "15066/11",
+   "mean_absolute_error": "67043/44",
    "max_absolute_error": "4525"
   },
   {
    "lake": "mead",
    "scenario": "minimum",
    "lead": 20,
-   "count": 86,
-   "mean_error": "127687/86",
-   "mean_absolute_error": "142065/86",
+   "count": 87,
+   "mean_error": "127816/87",
+   "mean_absolute_error": "47398/29",
    "max_absolute_error": "4544"
   },
   {
    "lake": "mead",
    "scenario": "minimum",
    "lead": 21,
-   "count": 85,
-   "mean_error": "132117/85",
-   "mean_absolute_error": "148317/85",
+   "count": 86,
+   "mean_error": "132217/86",
+   "mean_absolute_error": "148417/86",
    "max_absolute_error": "4649"
   },
   {
    "lake": "mead",
    "scenario": "minimum",
    "lead": 22,
-   "count": 84,
-   "mean_error": "137405/84",
-   "mean_absolute_error": "154477/84",
+   "count": 85,
+   "mean_error": "137563/85",
+   "mean_absolute_error": "30927/17",
    "max_absolute_error": "4728"
   },
   {
    "lake": "mead",
    "scenario": "minimum",
    "lead": 23,
-   "count": 83,
-   "mean_error": "143650/83",
-   "mean_absolute_error": "160410/83",
+   "count": 84,
+   "mean_error": "143509/84",
+   "mean_absolute_error": "53517/28",
    "max_absolute_error": "4586"
   },
   {
    "lake": "mead",
    "scenario": "most_probable",
    "lead": 0,
-   "count": 202,
-   "mean_error": "913/202",
-   "mean_absolute_error": "9685/202",
+   "count": 203,
+   "mean_error": "1040/203",
+   "mean_absolute_error": "9812/203",
    "max_absolute_error": "307"
   },
   {
    "lake": "mead",
    "scenario": "most_probable",
    "lead": 1,
-   "count": 201,
-   "mean_error": "6974/201",
-   "mean_absolute_error": "21070/201",
+   "count": 202,
+   "mean_error": "7477/202",
+   "mean_absolute_error": "21573/202",
    "max_absolute_error": "936"
   },
   {
    "lake": "mead",
    "scenario": "most_probable",
    "lead": 2,
-   "count": 200,
-   "mean_error": "11293/200",
-   "mean_absolute_error": "6397/40",
+   "count": 201,
+   "mean_error": "11734/201",
+   "mean_absolute_error": "32426/201",
    "max_absolute_error": "1589"
   },
   {
@@ -474,180 +474,180 @@
    "lake": "mead",
    "scenario": "most_probable",
    "lead": 4,
-   "count": 199,
-   "mean_error": "21307/199",
-   "mean_absolute_error": "58757/199",
+   "count": 200,
+   "mean_error": "21683/200",
+   "mean_absolute_error": "59133/200",
    "max_absolute_error": "2108"
   },
   {
    "lake": "mead",
    "scenario": "most_probable",
    "lead": 5,
-   "count": 198,
-   "mean_error": "25261/198",
-   "mean_absolute_error": "24037/66",
+   "count": 199,
+   "mean_error": "25674/199",
+   "mean_absolute_error": "72524/199",
    "max_absolute_error": "2254"
   },
   {
    "lake": "mead",
    "scenario": "most_probable",
    "lead": 6,
-   "count": 197,
-   "mean_error": "29965/197",
-   "mean_absolute_error": "85791/197",
+   "count": 198,
+   "mean_error": "15163/99",
+   "mean_absolute_error": "3916/9",
    "max_absolute_error": "2454"
   },
   {
    "lake": "mead",
    "scenario": "most_probable",
    "lead": 7,
-   "count": 196,
-   "mean_error": "18399/98",
-   "mean_absolute_error": "7107/14",
+   "count": 197,
+   "mean_error": "35809/197",
+   "mean_absolute_error": "100487/197",
    "max_absolute_error": "2732"
   },
   {
    "lake": "mead",
    "scenario": "most_probable",
    "lead": 8,
-   "count": 195,
-   "mean_error": "3337/15",
-   "mean_absolute_error": "37327/65",
+   "count": 196,
+   "mean_error": "216",
+   "mean_absolute_error": "56513/98",
    "max_absolute_error": "3044"
   },
   {
    "lake": "mead",
    "scenario": "most_probable",
    "lead": 9,
-   "count": 194,
-   "mean_error": "24592/97",
-   "mean_absolute_error": "62260/97",
+   "count": 195,
+   "mean_error": "16024/65",
+   "mean_absolute_error": "9664/15",
    "max_absolute_error": "3472"
   },
   {
    "lake": "mead",
    "scenario": "most_probable",
    "lead": 10,
-   "count": 193,
-   "mean_error": "53659/193",
-   "mean_absolute_error": "136805/193",
+   "count": 194,
+   "mean_error": "26215/97",
+   "mean_absolute_error": "69017/97",
    "max_absolute_error": "3959"
   },
   {
    "lake": "mead",
    "scenario": "most_probable",
    "lead": 11,
-   "count": 192,
-   "mean_error": "7261/24",
-   "mean_absolute_error": "24763/32",
+   "count": 193,
+   "mean_error": "57015/193",
+   "mean_absolute_error": "149651/193",
    "max_absolute_error": "4275"
   },
   {
    "lake": "mead",
    "scenario": "most_probable",
    "lead": 12,
-   "count": 191,
-   "mean_error": "62538/191",
-   "mean_absolute_error": "159330/191",
+   "count": 192,
+   "mean_error": "61673/192",
+   "mean_absolute_error": "160195/192",
    "max_absolute_error": "4647"
   },
   {
    "lake": "mead",
    "scenario": "most_probable",
    "lead": 13,
-   "count": 190,
-   "mean_error": "65687/190",
-   "mean_absolute_error": "169987/190",
+   "count": 191,
+   "mean_error": "64929/191",
+   "mean_absolute_error": "170745/191",
    "max_absolute_error": "4695"
   },
   {
    "lake": "mead",
    "scenario": "most_probable",
    "lead": 14,
-   "count": 189,
-   "mean_error": "67610/189",
-   "mean_absolute_error": "60014/63",
+   "count": 190,
+   "mean_error": "67117/190",
+   "mean_absolute_error": "36107/38",
    "max_absolute_error": "4609"
   },
   {
    "lake": "mead",
    "scenario": "most_probable",
    "lead": 15,
-   "count": 188,
-   "mean_error": "34741/94",
-   "mean_absolute_error": "95319/94",
+   "count": 189,
+   "mean_error": "69025/189",
+   "mean_absolute_error": "191095/189",
    "max_absolute_error": "4611"
   },
   {
    "lake": "mead",
    "scenario": "most_probable",
    "lead": 16,
-   "count": 187,
-   "mean_error": "71046/187",
-   "mean_absolute_error": "200314/187",
+   "count": 188,
+   "mean_error": "17645/47",
+   "mean_absolute_error": "50195/47",
    "max_absolute_error": "4195"
   },
   {
    "lake": "mead",
    "scenario": "most_probable",
    "lead": 17,
-   "count": 186,
-   "mean_error": "35810/93",
-   "mean_absolute_error": "104522/93",
+   "count": 187,
+   "mean_error": "71235/187",
+   "mean_absolute_error": "19039/17",
    "max_absolute_error": "3882"
   },
   {
    "lake": "mead",
    "scenario": "most_probable",
    "lead": 18,
-   "count": 185,
-   "mean_error": "1941/5",
-   "mean_absolute_error": "43355/37",
+   "count": 186,
+   "mean_error": "11905/31",
+   "mean_absolute_error": "108581/93",
    "max_absolute_error": "3866"
   },
   {
    "lake": "mead",
    "scenario": "most_probable",
    "lead": 19,
-   "count": 184,
-   "mean_error": "35873/92",
-   "mean_absolute_error": "112543/92",
+   "count": 185,
+   "mean_error": "71269/185",
+   "mean_absolute_error": "225563/185",
    "max_absolute_error": "3943"
   },
   {
    "lake": "mead",
    "scenario": "most_probable",
    "lead": 20,
-   "count": 183,
-   "mean_error": "23867/61",
-   "mean_absolute_error": "3815/3",
+   "count": 184,
+   "mean_error": "71111/184",
+   "mean_absolute_error": "233205/184",
    "max_absolute_error": "4257"
   },
   {
    "lake": "mead",
    "scenario": "most_probable",
    "lead": 21,
-   "count": 182,
-   "mean_error": "71443/182",
-   "mean_absolute_error": "241403/182",
+   "count": 183,
+   "mean_error": "23644/61",
+   "mean_absolute_error": "80638/61",
    "max_absolute_error": "4447"
   },
   {
    "lake": "mead",
    "scenario": "most_probable",
    "lead": 22,
-   "count": 181,
-   "mean_error": "71304/181",
-   "mean_absolute_error": "249540/181",
+   "count": 182,
+   "mean_error": "5039/13",
+   "mean_absolute_error": "125149/91",
    "max_absolute_error": "4564"
   },
   {
    "lake": "mead",
    "scenario": "most_probable",
    "lead": 23,
-   "count": 180,
-   "mean_error": "71717/180",
-   "mean_absolute_error": "51061/36",
+   "count": 181,
+   "mean_error": "69545/181",
+   "mean_absolute_error": "257477/181",
    "max_absolute_error": "4650"
   },
   {
@@ -663,9 +663,9 @@
    "lake": "powell",
    "scenario": "maximum",
    "lead": 1,
-   "count": 72,
-   "mean_error": "-6035/24",
-   "mean_absolute_error": "25655/72",
+   "count": 73,
+   "mean_error": "-16839/73",
+   "mean_absolute_error": "26921/73",
    "max_absolute_error": "1605"
   },
   {
@@ -681,9 +681,9 @@
    "lake": "powell",
    "scenario": "maximum",
    "lead": 3,
-   "count": 71,
-   "mean_error": "-48520/71",
-   "mean_absolute_error": "58138/71",
+   "count": 72,
+   "mean_error": "-47213/72",
+   "mean_absolute_error": "6605/8",
    "max_absolute_error": "3504"
   },
   {
@@ -708,18 +708,18 @@
    "lake": "powell",
    "scenario": "maximum",
    "lead": 6,
-   "count": 70,
-   "mean_error": "-57527/35",
-   "mean_absolute_error": "63346/35",
+   "count": 71,
+   "mean_error": "-113748/71",
+   "mean_absolute_error": "127998/71",
    "max_absolute_error": "5900"
   },
   {
    "lake": "powell",
    "scenario": "maximum",
    "lead": 7,
-   "count": 69,
-   "mean_error": "-149258/69",
-   "mean_absolute_error": "158342/69",
+   "count": 70,
+   "mean_error": "-14733/7",
+   "mean_absolute_error": "16027/7",
    "max_absolute_error": "6300"
   },
   {
@@ -744,9 +744,9 @@
    "lake": "powell",
    "scenario": "maximum",
    "lead": 10,
-   "count": 68,
-   "mean_error": "-64404/17",
-   "mean_absolute_error": "131779/34",
+   "count": 69,
+   "mean_error": "-259424/69",
+   "mean_absolute_error": "265366/69",
    "max_absolute_error": "9552"
   },
   {
@@ -771,9 +771,9 @@
    "lake": "powell",
    "scenario": "maximum",
    "lead": 13,
-   "count": 67,
-   "mean_error": "-306892/67",
-   "mean_absolute_error": "311460/67",
+   "count": 68,
+   "mean_error": "-312301/68",
+   "mean_absolute_error": "316869/68",
    "max_absolute_error": "10741"
   },
   {
@@ -789,9 +789,9 @@
    "lake": "powell",
    "scenario": "maximum",
    "lead": 15,
-   "count": 66,
-   "mean_error": "-335603/66",
-   "mean_absolute_error": "112989/22",
+   "count": 67,
+   "mean_error": "-341622/67",
+   "mean_absolute_error": "344986/67",
    "max_absolute_error": "11060"
   },
   {
@@ -825,9 +825,9 @@
    "lake": "powell",
    "scenario": "maximum",
    "lead": 19,
-   "count": 65,
-   "mean_error": "-371759/65",
-   "mean_absolute_error": "5731",
+   "count": 66,
+   "mean_error": "-377341/66",
+   "mean_absolute_error": "378097/66",
    "max_absolute_error": "11450"
   },
   {
@@ -852,9 +852,9 @@
    "lake": "powell",
    "scenario": "maximum",
    "lead": 22,
-   "count": 64,
-   "mean_error": "-24431/4",
-   "mean_absolute_error": "97799/16",
+   "count": 65,
+   "mean_error": "-399463/65",
+   "mean_absolute_error": "30751/5",
    "max_absolute_error": "12968"
   },
   {
@@ -870,243 +870,243 @@
    "lake": "powell",
    "scenario": "minimum",
    "lead": 0,
-   "count": 106,
-   "mean_error": "3901/106",
-   "mean_absolute_error": "9623/106",
+   "count": 107,
+   "mean_error": "4440/107",
+   "mean_absolute_error": "10162/107",
    "max_absolute_error": "732"
   },
   {
    "lake": "powell",
    "scenario": "minimum",
    "lead": 1,
-   "count": 105,
-   "mean_error": "7858/105",
-   "mean_absolute_error": "18952/105",
-   "max_absolute_error": "968"
+   "count": 106,
+   "mean_error": "9167/106",
+   "mean_absolute_error": "20261/106",
+   "max_absolute_error": "1309"
   },
   {
    "lake": "powell",
    "scenario": "minimum",
    "lead": 2,
-   "count": 104,
-   "mean_error": "16013/104",
-   "mean_absolute_error": "29935/104",
+   "count": 105,
+   "mean_error": "2512/15",
+   "mean_absolute_error": "10502/35",
    "max_absolute_error": "2288"
   },
   {
    "lake": "powell",
    "scenario": "minimum",
    "lead": 3,
-   "count": 103,
-   "mean_error": "24679/103",
-   "mean_absolute_error": "41475/103",
+   "count": 104,
+   "mean_error": "253",
+   "mean_absolute_error": "829/2",
    "max_absolute_error": "2791"
   },
   {
    "lake": "powell",
    "scenario": "minimum",
    "lead": 4,
-   "count": 102,
-   "mean_error": "18452/51",
-   "mean_absolute_error": "27680/51",
+   "count": 103,
+   "mean_error": "38721/103",
+   "mean_absolute_error": "57177/103",
    "max_absolute_error": "2875"
   },
   {
    "lake": "powell",
    "scenario": "minimum",
    "lead": 5,
-   "count": 101,
-   "mean_error": "53915/101",
-   "mean_absolute_error": "74291/101",
+   "count": 102,
+   "mean_error": "27973/51",
+   "mean_absolute_error": "38161/51",
    "max_absolute_error": "3926"
   },
   {
    "lake": "powell",
    "scenario": "minimum",
    "lead": 6,
-   "count": 100,
-   "mean_error": "16743/25",
-   "mean_absolute_error": "22619/25",
+   "count": 101,
+   "mean_error": "68755/101",
+   "mean_absolute_error": "92259/101",
    "max_absolute_error": "5246"
   },
   {
    "lake": "powell",
    "scenario": "minimum",
    "lead": 7,
-   "count": 99,
-   "mean_error": "25316/33",
-   "mean_absolute_error": "101462/99",
+   "count": 100,
+   "mean_error": "19899/25",
+   "mean_absolute_error": "10511/10",
    "max_absolute_error": "5328"
   },
   {
    "lake": "powell",
    "scenario": "minimum",
    "lead": 8,
-   "count": 98,
-   "mean_error": "89091/98",
-   "mean_absolute_error": "116189/98",
+   "count": 99,
+   "mean_error": "10277/11",
+   "mean_absolute_error": "119591/99",
    "max_absolute_error": "5285"
   },
   {
    "lake": "powell",
    "scenario": "minimum",
    "lead": 9,
-   "count": 97,
-   "mean_error": "100299/97",
-   "mean_absolute_error": "128191/97",
+   "count": 98,
+   "mean_error": "51873/49",
+   "mean_absolute_error": "65819/49",
    "max_absolute_error": "5167"
   },
   {
    "lake": "powell",
    "scenario": "minimum",
    "lead": 10,
-   "count": 96,
-   "mean_error": "37605/32",
-   "mean_absolute_error": "142997/96",
+   "count": 97,
+   "mean_error": "115346/97",
+   "mean_absolute_error": "145528/97",
    "max_absolute_error": "5273"
   },
   {
    "lake": "powell",
    "scenario": "minimum",
    "lead": 11,
-   "count": 95,
-   "mean_error": "119894/95",
-   "mean_absolute_error": "150648/95",
+   "count": 96,
+   "mean_error": "122873/96",
+   "mean_absolute_error": "51209/32",
    "max_absolute_error": "5250"
   },
   {
    "lake": "powell",
    "scenario": "minimum",
    "lead": 12,
-   "count": 94,
-   "mean_error": "124061/94",
-   "mean_absolute_error": "157033/94",
+   "count": 95,
+   "mean_error": "126669/95",
+   "mean_absolute_error": "159641/95",
    "max_absolute_error": "5182"
   },
   {
    "lake": "powell",
    "scenario": "minimum",
    "lead": 13,
-   "count": 93,
-   "mean_error": "124771/93",
-   "mean_absolute_error": "55317/31",
+   "count": 94,
+   "mean_error": "127791/94",
+   "mean_absolute_error": "168971/94",
    "max_absolute_error": "5147"
   },
   {
    "lake": "powell",
    "scenario": "minimum",
    "lead": 14,
-   "count": 92,
-   "mean_error": "32519/23",
-   "mean_absolute_error": "3907/2",
+   "count": 93,
+   "mean_error": "133082/93",
+   "mean_absolute_error": "182728/93",
    "max_absolute_error": "5148"
   },
   {
    "lake": "powell",
    "scenario": "minimum",
    "lead": 15,
-   "count": 91,
-   "mean_error": "18961/13",
-   "mean_absolute_error": "187909/91",
+   "count": 92,
+   "mean_error": "67779/46",
+   "mean_absolute_error": "47685/23",
    "max_absolute_error": "5150"
   },
   {
    "lake": "powell",
    "scenario": "minimum",
    "lead": 16,
-   "count": 90,
-   "mean_error": "13426/9",
-   "mean_absolute_error": "32468/15",
+   "count": 91,
+   "mean_error": "136931/91",
+   "mean_absolute_error": "197479/91",
    "max_absolute_error": "5228"
   },
   {
    "lake": "powell",
    "scenario": "minimum",
    "lead": 17,
-   "count": 89,
-   "mean_error": "139806/89",
-   "mean_absolute_error": "202764/89",
+   "count": 90,
+   "mean_error": "15823/10",
+   "mean_absolute_error": "13691/6",
    "max_absolute_error": "5182"
   },
   {
    "lake": "powell",
    "scenario": "minimum",
    "lead": 18,
-   "count": 88,
-   "mean_error": "3299/2",
-   "mean_absolute_error": "51879/22",
+   "count": 89,
+   "mean_error": "145992/89",
+   "mean_absolute_error": "208352/89",
    "max_absolute_error": "5420"
   },
   {
    "lake": "powell",
    "scenario": "minimum",
    "lead": 19,
-   "count": 87,
-   "mean_error": "49272/29",
-   "mean_absolute_error": "210124/87",
+   "count": 88,
+   "mean_error": "74355/44",
+   "mean_absolute_error": "105509/44",
    "max_absolute_error": "5563"
   },
   {
    "lake": "powell",
    "scenario": "minimum",
    "lead": 20,
-   "count": 86,
-   "mean_error": "155721/86",
-   "mean_absolute_error": "214989/86",
+   "count": 87,
+   "mean_error": "155920/87",
+   "mean_absolute_error": "215188/87",
    "max_absolute_error": "5609"
   },
   {
    "lake": "powell",
    "scenario": "minimum",
    "lead": 21,
-   "count": 85,
-   "mean_error": "161076/85",
-   "mean_absolute_error": "220972/85",
+   "count": 86,
+   "mean_error": "161431/86",
+   "mean_absolute_error": "221327/86",
    "max_absolute_error": "5756"
   },
   {
    "lake": "powell",
    "scenario": "minimum",
    "lead": 22,
-   "count": 84,
-   "mean_error": "83653/42",
-   "mean_absolute_error": "37749/14",
+   "count": 85,
+   "mean_error": "167442/85",
+   "mean_absolute_error": "45326/17",
    "max_absolute_error": "5814"
   },
   {
    "lake": "powell",
    "scenario": "minimum",
    "lead": 23,
-   "count": 83,
-   "mean_error": "168450/83",
-   "mean_absolute_error": "228588/83",
+   "count": 84,
+   "mean_error": "168923/84",
+   "mean_absolute_error": "32723/12",
    "max_absolute_error": "5797"
   },
   {
    "lake": "powell",
    "scenario": "most_probable",
    "lead": 0,
-   "count": 202,
-   "mean_error": "-1637/101",
-   "mean_absolute_error": "10693/101",
+   "count": 203,
+   "mean_error": "-2735/203",
+   "mean_absolute_error": "21925/203",
    "max_absolute_error": "813"
   },
   {
    "lake": "powell",
    "scenario": "most_probable",
    "lead": 1,
-   "count": 201,
-   "mean_error": "-7237/201",
-   "mean_absolute_error": "12289/67",
+   "count": 202,
+   "mean_error": "-2964/101",
+   "mean_absolute_error": "19088/101",
    "max_absolute_error": "2050"
   },
   {
    "lake": "powell",
    "scenario": "most_probable",
    "lead": 2,
-   "count": 200,
-   "mean_error": "-12823/200",
-   "mean_absolute_error": "56761/200",
+   "count": 201,
+   "mean_error": "-11252/201",
+   "mean_absolute_error": "19444/67",
    "max_absolute_error": "2506"
   },
   {
@@ -1122,180 +1122,180 @@
    "lake": "powell",
    "scenario": "most_probable",
    "lead": 4,
-   "count": 199,
-   "mean_error": "-18539/199",
-   "mean_absolute_error": "109277/199",
+   "count": 200,
+   "mean_error": "-16851/200",
+   "mean_absolute_error": "22193/40",
    "max_absolute_error": "2846"
   },
   {
    "lake": "powell",
    "scenario": "most_probable",
    "lead": 5,
-   "count": 198,
-   "mean_error": "-17905/198",
-   "mean_absolute_error": "135581/198",
+   "count": 199,
+   "mean_error": "-16083/199",
+   "mean_absolute_error": "137403/199",
    "max_absolute_error": "3660"
   },
   {
    "lake": "powell",
    "scenario": "most_probable",
    "lead": 6,
-   "count": 197,
-   "mean_error": "-19370/197",
-   "mean_absolute_error": "165356/197",
+   "count": 198,
+   "mean_error": "-5807/66",
+   "mean_absolute_error": "167305/198",
    "max_absolute_error": "4093"
   },
   {
    "lake": "powell",
    "scenario": "most_probable",
    "lead": 7,
-   "count": 196,
-   "mean_error": "-13037/98",
-   "mean_absolute_error": "95541/98",
+   "count": 197,
+   "mean_error": "-22688/197",
+   "mean_absolute_error": "194468/197",
    "max_absolute_error": "4208"
   },
   {
    "lake": "powell",
    "scenario": "most_probable",
    "lead": 8,
-   "count": 195,
-   "mean_error": "-12738/65",
-   "mean_absolute_error": "218798/195",
+   "count": 196,
+   "mean_error": "-5079/28",
+   "mean_absolute_error": "31637/28",
    "max_absolute_error": "4181"
   },
   {
    "lake": "powell",
    "scenario": "most_probable",
    "lead": 9,
-   "count": 194,
-   "mean_error": "-26145/97",
-   "mean_absolute_error": "124126/97",
+   "count": 195,
+   "mean_error": "-49631/195",
+   "mean_absolute_error": "83637/65",
    "max_absolute_error": "4070"
   },
   {
    "lake": "powell",
    "scenario": "most_probable",
    "lead": 10,
-   "count": 193,
-   "mean_error": "-66047/193",
-   "mean_absolute_error": "280291/193",
+   "count": 194,
+   "mean_error": "-32307/97",
+   "mean_absolute_error": "140862/97",
    "max_absolute_error": "4010"
   },
   {
    "lake": "powell",
    "scenario": "most_probable",
    "lead": 11,
-   "count": 192,
-   "mean_error": "-26833/64",
-   "mean_absolute_error": "104379/64",
+   "count": 193,
+   "mean_error": "-79451/193",
+   "mean_absolute_error": "314185/193",
    "max_absolute_error": "4113"
   },
   {
    "lake": "powell",
    "scenario": "most_probable",
    "lead": 12,
-   "count": 191,
-   "mean_error": "-97551/191",
-   "mean_absolute_error": "347669/191",
+   "count": 192,
+   "mean_error": "-16215/32",
+   "mean_absolute_error": "173965/96",
    "max_absolute_error": "4437"
   },
   {
    "lake": "powell",
    "scenario": "most_probable",
    "lead": 13,
-   "count": 190,
-   "mean_error": "-57857/95",
-   "mean_absolute_error": "37792/19",
+   "count": 191,
+   "mean_error": "-115353/191",
+   "mean_absolute_error": "378281/191",
    "max_absolute_error": "5544"
   },
   {
    "lake": "powell",
    "scenario": "most_probable",
    "lead": 14,
-   "count": 189,
-   "mean_error": "-45173/63",
-   "mean_absolute_error": "403763/189",
+   "count": 190,
+   "mean_error": "-13508/19",
+   "mean_absolute_error": "202101/95",
    "max_absolute_error": "6370"
   },
   {
    "lake": "powell",
    "scenario": "most_probable",
    "lead": 15,
-   "count": 188,
-   "mean_error": "-155553/188",
-   "mean_absolute_error": "427391/188",
+   "count": 189,
+   "mean_error": "-22204/27",
+   "mean_absolute_error": "427516/189",
    "max_absolute_error": "6889"
   },
   {
    "lake": "powell",
    "scenario": "most_probable",
    "lead": 16,
-   "count": 187,
-   "mean_error": "-176155/187",
-   "mean_absolute_error": "40343/17",
+   "count": 188,
+   "mean_error": "-44105/47",
+   "mean_absolute_error": "222019/94",
    "max_absolute_error": "6949"
   },
   {
    "lake": "powell",
    "scenario": "most_probable",
    "lead": 17,
-   "count": 186,
-   "mean_error": "-196721/186",
-   "mean_absolute_error": "460961/186",
+   "count": 187,
+   "mean_error": "-197316/187",
+   "mean_absolute_error": "461556/187",
    "max_absolute_error": "7143"
   },
   {
    "lake": "powell",
    "scenario": "most_probable",
    "lead": 18,
-   "count": 185,
-   "mean_error": "-43760/37",
-   "mean_absolute_error": "12622/5",
+   "count": 186,
+   "mean_error": "-220769/186",
+   "mean_absolute_error": "468983/186",
    "max_absolute_error": "7448"
   },
   {
    "lake": "powell",
    "scenario": "most_probable",
    "lead": 19,
-   "count": 184,
-   "mean_error": "-30196/23",
-   "mean_absolute_error": "117397/46",
+   "count": 185,
+   "mean_error": "-48791/37",
+   "mean_absolute_error": "94395/37",
    "max_absolute_error": "7458"
   },
   {
    "lake": "powell",
    "scenario": "most_probable",
    "lead": 20,
-   "count": 183,
-   "mean_error": "-264890/183",
-   "mean_absolute_error": "472514/183",
+   "count": 184,
+   "mean_error": "-1454",
+   "mean_absolute_error": "59395/23",
    "max_absolute_error": "7518"
   },
   {
    "lake": "powell",
    "scenario": "most_probable",
    "lead": 21,
-   "count": 182,
-   "mean_error": "-287709/182",
-   "mean_absolute_error": "476797/182",
+   "count": 183,
+   "mean_error": "-290306/183",
+   "mean_absolute_error": "159798/61",
    "max_absolute_error": "8639"
   },
   {
    "lake": "powell",
    "scenario": "most_probable",
    "lead": 22,
-   "count": 181,
-   "mean_error": "-310045/181",
-   "mean_absolute_error": "485285/181",
+   "count": 182,
+   "mean_error": "-156616/91",
+   "mean_absolute_error": "244236/91",
    "max_absolute_error": "9236"
   },
   {
    "lake": "powell",
    "scenario": "most_probable",
    "lead": 23,
-   "count": 180,
-   "mean_error": "-33413/18",
-   "mean_absolute_error": "123338/45",
+   "count": 181,
+   "mean_error": "-336910/181",
+   "mean_absolute_error": "496132/181",
    "max_absolute_error": "9761"
   }
  ],
@@ -1312,7 +1312,7 @@
    "lead": 1,
    "below_minimum": 29,
    "inside": 15,
-   "above_maximum": 28
+   "above_maximum": 29
   },
   {
    "lake": "mead",
@@ -1326,7 +1326,7 @@
    "lead": 3,
    "below_minimum": 24,
    "inside": 22,
-   "above_maximum": 25
+   "above_maximum": 26
   },
   {
    "lake": "mead",
@@ -1347,12 +1347,12 @@
    "lead": 6,
    "below_minimum": 20,
    "inside": 32,
-   "above_maximum": 18
+   "above_maximum": 19
   },
   {
    "lake": "mead",
    "lead": 7,
-   "below_minimum": 22,
+   "below_minimum": 23,
    "inside": 31,
    "above_maximum": 16
   },
@@ -1375,7 +1375,7 @@
    "lead": 10,
    "inside": 35,
    "above_maximum": 14,
-   "below_minimum": 19
+   "below_minimum": 20
   },
   {
    "lake": "mead",
@@ -1396,7 +1396,7 @@
    "lead": 13,
    "inside": 33,
    "above_maximum": 14,
-   "below_minimum": 20
+   "below_minimum": 21
   },
   {
    "lake": "mead",
@@ -1410,7 +1410,7 @@
    "lead": 15,
    "inside": 37,
    "above_maximum": 13,
-   "below_minimum": 16
+   "below_minimum": 17
   },
   {
    "lake": "mead",
@@ -1437,7 +1437,7 @@
    "lake": "mead",
    "lead": 19,
    "inside": 35,
-   "below_minimum": 17,
+   "below_minimum": 18,
    "above_maximum": 13
   },
   {
@@ -1457,7 +1457,7 @@
   {
    "lake": "mead",
    "lead": 22,
-   "inside": 36,
+   "inside": 37,
    "below_minimum": 14,
    "above_maximum": 14
   },
@@ -1480,7 +1480,7 @@
    "lead": 1,
    "below_minimum": 33,
    "inside": 18,
-   "above_maximum": 21
+   "above_maximum": 22
   },
   {
    "lake": "powell",
@@ -1492,7 +1492,7 @@
   {
    "lake": "powell",
    "lead": 3,
-   "above_maximum": 12,
+   "above_maximum": 13,
    "inside": 32,
    "below_minimum": 27
   },
@@ -1515,14 +1515,14 @@
    "lead": 6,
    "below_minimum": 22,
    "inside": 40,
-   "above_maximum": 8
+   "above_maximum": 9
   },
   {
    "lake": "powell",
    "lead": 7,
    "below_minimum": 19,
    "inside": 44,
-   "above_maximum": 6
+   "above_maximum": 7
   },
   {
    "lake": "powell",
@@ -1542,7 +1542,7 @@
    "lake": "powell",
    "lead": 10,
    "below_minimum": 18,
-   "inside": 47,
+   "inside": 48,
    "above_maximum": 3
   },
   {
@@ -1563,7 +1563,7 @@
    "lake": "powell",
    "lead": 13,
    "below_minimum": 22,
-   "inside": 43,
+   "inside": 44,
    "above_maximum": 2
   },
   {
@@ -1577,7 +1577,7 @@
    "lake": "powell",
    "lead": 15,
    "below_minimum": 22,
-   "inside": 42,
+   "inside": 43,
    "above_maximum": 2
   },
   {
@@ -1605,7 +1605,7 @@
    "lake": "powell",
    "lead": 19,
    "below_minimum": 20,
-   "inside": 44,
+   "inside": 45,
    "above_maximum": 1
   },
   {
@@ -1626,7 +1626,7 @@
    "lake": "powell",
    "lead": 22,
    "below_minimum": 15,
-   "inside": 48,
+   "inside": 49,
    "above_maximum": 1
   },
   {
